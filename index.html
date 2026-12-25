@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeMaster | Virtual Keyboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h2>⌨️ TypeMaster</h2>
+        <span>VIRTUAL KEYBOARD</span>
+    </header>
+
+    <section class="welcome">
+        <h1>Start Typing Your Ideas</h1>
+        <p>Use your mouse or physical keyboard to type.</p>
+    </section>
+
+    <div class="typing-area">
+        <div class="area-header">
+            <h3>Your Text</h3>
+            <button id="clearBtn">Clear All ✕</button>
+        </div>
+
+        <textarea id="textArea"
+        placeholder="Start typing here..."></textarea>
+
+        <div class="stats">
+            <span>Characters: <b id="charCount">0</b></span>
+            <span>Words: <b id="wordCount">0</b></span>
+        </div>
+    </div>
+
+    <section class="keyboard-section">
+        <div class="keyboard-title">
+            <h3>Keyboard Layout</h3>
+            <span>QWERTY</span>
+        </div>
+
+        <div id="keyboard" class="keyboard"></div>
+    </section>
+
+    <footer>
+        <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
